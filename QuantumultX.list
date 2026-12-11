@@ -34,11 +34,7 @@ HOST, embya.yusen.cyou, Star
 HOST, emby.yusen.cc.cd, Star
 HOST, cf.sfcj.org, Star
 HOST-SUFFIX, okemby.org, Star
-# Finance
-HOST-KEYWORD, thinkorswim, Star
-HOST-KEYWORD, tdameritrade, Star
-HOST-KEYWORD, schwab, Star
-
+# Weather
 HOST-SUFFIX, openweathermap.org, Star
 HOST-SUFFIX, darksky.net, Star
 HOST-SUFFIX, met.no, Star
