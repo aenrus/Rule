@@ -35,11 +35,7 @@ payload:
   - DOMAIN,emby.yusen.cc.cd
   - DOMAIN,cf.sfcj.org
   - DOMAIN-SUFFIX,okemby.org
-  # Finance
-  - DOMAIN-KEYWORD,thinkorswim
-  - DOMAIN-KEYWORD,tdameritrade
-  - DOMAIN-KEYWORD,schwab
-
+  # Weather
   - DOMAIN-SUFFIX,openweathermap.org
   - DOMAIN-SUFFIX,darksky.net
   - DOMAIN-SUFFIX,met.no
